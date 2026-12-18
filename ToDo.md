@@ -45,6 +45,16 @@ meist ein einfaches eigenes TWR. Die Anker brauchen dafür voraussichtlich versc
 ### 4. Plan A oder Plan B
 - [ ] Stichtag und Kriterium festlegen, ab wann von Plan A (Handy) auf Plan B (ESP32) gewechselt wird
 
+### 5. Aufgabenverteilung (Vorschlag von Claude, im Team besprechen)
+Einschätzung anhand der Aufgabenlisten, nicht gemessen: Patrick hat in der Diplomarbeit am meisten, Andres im DIC-Projekt am wenigsten.
+- [ ] Zuerst: Jede Person schätzt die Stunden pro Aufgabe, dann Summen vergleichen. Ab ca. 20 % Unterschied umverteilen.
+- [ ] Mit dem Betreuer klären, ob die Themen noch geändert werden dürfen, falls sie schon eingereicht sind
+- [ ] Andres übernimmt Kartenmodell und Dijkstra, Patrick behält die Anzeige in der App (Schnittstelle dazwischen festlegen)
+- [ ] Andres übernimmt im DIC-Projekt die PC-Seite: Daten empfangen, als CSV speichern, Position anzeigen. Patrick liefert die Daten über USB.
+- [ ] Andres übernimmt die Raumvermessung und die Auswertung der Messreihen, auch für Daniels Kalibrierung
+- [ ] Verbindungsplatine: an die Person mit der meisten Platinenerfahrung, erst nach dem ersten Ranging
+- [ ] iOS ganz streichen statt optional (entlastet Daniel und Patrick)
+
 ## Immer am Ende jeder Session (nicht abhaken)
 - Vor dem letzten Push prüfen, dass keine SDK-Dateien, Toolchains oder Datenblatt-PDFs im Repo sind (git status und git ls-files ansehen).
   Grund: Das Repo ist öffentlich, Qorvo-Unterlagen dürfen nicht ohne Zustimmung weitergegeben werden.
