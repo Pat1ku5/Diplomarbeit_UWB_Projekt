@@ -42,9 +42,6 @@ meist ein einfaches eigenes TWR. Die Anker brauchen dafür voraussichtlich versc
 - [ ] Genauigkeit, Messrate, Raumgröße und Ankerzahl festlegen (Beispiel: 4 Anker, Fehler unter 30 cm, 5 Hz)
 - [ ] Festlegen, was bei der Abgabe des DIC-Projekts vorgeführt wird
 
-### 4. Plan A oder Plan B
-- [ ] Stichtag und Kriterium festlegen, ab wann von Plan A (Handy) auf Plan B (ESP32) gewechselt wird
-
 ### 5. Aufgabenverteilung (Vorschlag von Claude, im Team besprechen)
 Einschätzung anhand der Aufgabenlisten, nicht gemessen: Patrick hat in der Diplomarbeit am meisten, Andres im DIC-Projekt am wenigsten.
 - [ ] Zuerst: Jede Person schätzt die Stunden pro Aufgabe, dann Summen vergleichen. Ab ca. 20 % Unterschied umverteilen.
@@ -68,7 +65,3 @@ Einschätzung anhand der Aufgabenlisten, nicht gemessen: Patrick hat in der Dipl
 - [ ] Genaue Abgabetermine für DIC-Projekt und Diplomarbeit eintragen
 - [ ] Vorgaben der Schule klären: Zeitaufzeichnung, Betreuerprotokolle, Zitierweise, Angabe der KI-Nutzung
 - [ ] Format für Messprotokolle festlegen: Rohdaten als CSV, Aufbau, Firmwarestand, Referenzdistanz
-
-## Hardware-Warnung
-- [ ] Arduino Uno nicht direkt mit dem EVB verbinden, bevor die Spannungsgrenzen im DWM3000-Datenblatt geprüft sind.
-      Der Uno arbeitet mit 5-V-Logik. Laut Schaltplan liegen in den SPI-Leitungen nur 49,9-Ohm-Widerstände, kein Pegelwandler.
