@@ -45,7 +45,6 @@ meist ein einfaches eigenes TWR. Die Anker brauchen dafür voraussichtlich versc
 ### 5. Aufgabenverteilung (Vorschlag von Claude, im Team besprechen)
 Einschätzung anhand der Aufgabenlisten, nicht gemessen: Patrick hat in der Diplomarbeit am meisten, Andres im DIC-Projekt am wenigsten.
 - [ ] Zuerst: Jede Person schätzt die Stunden pro Aufgabe, dann Summen vergleichen. Ab ca. 20 % Unterschied umverteilen.
-- [ ] Mit dem Betreuer klären, ob die Themen noch geändert werden dürfen, falls sie schon eingereicht sind
 - [ ] Andres übernimmt Kartenmodell und Dijkstra, Patrick behält die Anzeige in der App (Schnittstelle dazwischen festlegen)
 - [ ] Andres übernimmt im DIC-Projekt die PC-Seite: Daten empfangen, als CSV speichern, Position anzeigen. Patrick liefert die Daten über USB.
 - [ ] Andres übernimmt die Raumvermessung und die Auswertung der Messreihen, auch für Daniels Kalibrierung
