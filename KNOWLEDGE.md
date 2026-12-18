@@ -18,6 +18,8 @@ HTL-Diplomarbeit im Dreierteam: Indoor-Positionierung mit UWB, Trilateration, Na
 - 5x Qorvo DWM3001CDK
 - 1x Qorvo DWM3000EVB
 - 1x ESP32 (laut Liste), dazu 3 ESP32 und 3 Arduino Uno als Reserve
+  - Getestet am 17.12.2026 (ein Board): Chip ESP32-D0WD-V3 Rev. 3.1, 2 Kerne, 240 MHz, 4 MB Flash, USB-Adapter CH340.
+    RAM, Flash, WLAN und BLE in Ordnung, GPIO nicht getestet. Boardbezeichnung noch offen.
 - Samsung Galaxy S21 Ultra 5G, iPhone 13
 
 ## Architektur

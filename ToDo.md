@@ -45,10 +45,6 @@ meist ein einfaches eigenes TWR. Die Anker brauchen dafür voraussichtlich versc
 ### 4. Plan A oder Plan B
 - [ ] Stichtag und Kriterium festlegen, ab wann von Plan A (Handy) auf Plan B (ESP32) gewechselt wird
 
-### 5. Widerspruch iPhone
-In KNOWLEDGE.md war iPhone-Ranging unter "Ziele" ein Ziel, in Plan A war iOS optional.
-- [x] Entscheiden und KNOWLEDGE.md anpassen (18.12.2026: iPhone ist optional)
-
 ## Immer am Ende jeder Session (nicht abhaken)
 - Vor dem letzten Push prüfen, dass keine SDK-Dateien, Toolchains oder Datenblatt-PDFs im Repo sind (git status und git ls-files ansehen).
   Grund: Das Repo ist öffentlich, Qorvo-Unterlagen dürfen nicht ohne Zustimmung weitergegeben werden.
@@ -56,8 +52,7 @@ In KNOWLEDGE.md war iPhone-Ranging unter "Ziele" ein Ziel, in Plan A war iOS opt
 ## Organisation und Repo
 - [ ] Daniel und Andres als Collaborators einladen (GitHub: Settings, Collaborators, Add people). Klonen geht ohne Einladung, Pushen nicht.
 - [ ] Vorschlag aus AUFGABEN_claude.md im Team besprechen, in AUFGABEN.md übernehmen, danach AUFGABEN_claude.md löschen
-- [ ] Commit-Regel in CLAUDE.md erweitern: ToDo.md, README.md, .gitignore und .claude/ fehlen in der Liste der erlaubten Dateien
-- [ ] Typ des ESP32-Boards feststellen und in KNOWLEDGE.md unter Hardware eintragen
+- [ ] Genaue Boardbezeichnung des ESP32 (Aufdruck auf Modul und Platine) in KNOWLEDGE.md unter Hardware ergänzen. Der Chip ist schon eingetragen.
 
 ## Termine und schriftliche Arbeit
 - [ ] Genaue Abgabetermine für DIC-Projekt und Diplomarbeit eintragen
