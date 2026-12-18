@@ -34,7 +34,10 @@ Jeder Ordner hat eine eigene KNOWLEDGE.md für Teilbereichswissen.
 1. Neue Datei log/JJJJ-MM-TT_PersonName_thema.md mit: gemacht, gelernt, offen.
 2. Gemeinsames Wissen in KNOWLEDGE.md, Teilbereichswissen in die KNOWLEDGE.md des Ordners. Veraltetes ersetzen, nicht nur anhängen. Höchstens ca. 150 Zeilen pro Datei.
 3. Fehler, die nicht wiederholt werden sollen, unter "Fehler" eintragen: Problem, Ursache, Lösung.
-4. Committen und pushen.
+4. Zeitaufzeichnung: Beginn und Ende der Session als Anhaltspunkt nennen und nach der tatsächlichen Arbeitszeit fragen,
+   auch nach Arbeit ohne Claude. Erst nach Bestätigung in ZEITEN.md im Ordner der Person eintragen, nie schätzen.
+   Fehlt die Datei, nach dem Muster von patrick-app-esp32-navigation/ZEITEN.md anlegen.
+5. Committen und pushen.
 
 ## Bewerten von Ideen
 Zuerst stärkste Gegenargumente, Risiken, versteckte Annahmen und Aufwandsfallen, dann Vorteile und Alternativen.
