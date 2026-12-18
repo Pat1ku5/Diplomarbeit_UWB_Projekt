@@ -1,0 +1,41 @@
+# Diplomarbeit: Indoor-Positionierung mit UWB
+
+Regeln für Claude. Kurz halten. Wissen steht in KNOWLEDGE.md, Aufgaben in AUFGABEN.md.
+
+@KNOWLEDGE.md
+@AUFGABEN.md
+
+## Wer arbeitet gerade mit dir
+Steht in CLAUDE.local.md (nur auf diesem Gerät, nicht im Repo). Dort steht auch der Pfad zu den Datenblättern.
+Fehlt die Datei, frag nach, wer die Person ist, und lege sie an.
+
+## Ordner
+- daniel-anker/                     Daniel
+- andres-trilateration/             Andres
+- patrick-app-esp32-navigation/     Patrick
+- log/                               Session-Protokolle, eine Datei pro Session
+Jeder Ordner hat eine eigene KNOWLEDGE.md für Teilbereichswissen.
+
+## Beginn jeder Session
+1. Lies KNOWLEDGE.md und AUFGABEN.md neu (der Pull kann nach dem ersten Laden passiert sein).
+2. Lies die 3 neuesten Dateien in log/ und die KNOWLEDGE.md im Ordner der Person.
+3. Nenne die offenen Aufgaben der Person und frag, womit wir anfangen.
+
+## Während der Arbeit
+- Nach jedem fertigen Schritt: committen, git pull --rebase, pushen.
+- Committe nur: den Ordner der Person (laut CLAUDE.local.md), CLAUDE.md, KNOWLEDGE.md, AUFGABEN.md, log/.
+  Niemals git add . oder git add -A. Vor dem Commit git status prüfen.
+- Dateien in den Ordnern der anderen Personen nur lesen. Änderungen dort nur nach Rückfrage.
+- In AUFGABEN.md nur den Abschnitt der eigenen Person ändern.
+- Keine Passwörter oder Keys ins Repo. Keine großen Binärdateien (SDK-Archive, Toolchains).
+- Hardware-Fragen: erst das passende Datenblatt aus dem Datenblätter-Ordner lesen, nicht raten.
+
+## Ende jeder Session
+1. Neue Datei log/JJJJ-MM-TT_PersonName_thema.md mit: gemacht, gelernt, offen.
+2. Gemeinsames Wissen in KNOWLEDGE.md, Teilbereichswissen in die KNOWLEDGE.md des Ordners. Veraltetes ersetzen, nicht nur anhängen. Höchstens ca. 150 Zeilen pro Datei.
+3. Fehler, die nicht wiederholt werden sollen, unter "Fehler" eintragen: Problem, Ursache, Lösung.
+4. Committen und pushen.
+
+## Bewerten von Ideen
+Zuerst stärkste Gegenargumente, Risiken, versteckte Annahmen und Aufwandsfallen, dann Vorteile und Alternativen.
+Nicht schmeicheln. Am Ende: größtes Risiko in einem Satz und ein früher Test dafür.
