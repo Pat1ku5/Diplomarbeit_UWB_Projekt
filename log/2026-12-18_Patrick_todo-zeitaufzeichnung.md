@@ -12,4 +12,3 @@
 ## Offen
 - Aufgabenverteilung im Team besprechen, vorher Stunden pro Aufgabe schätzen.
 - Aufgabenvorschlag aus AUFGABEN_claude.md in AUFGABEN.md übernehmen.
-- Arbeitszeit nach 22:38 noch nicht in ZEITEN.md eingetragen.
