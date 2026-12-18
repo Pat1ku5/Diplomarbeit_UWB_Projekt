@@ -7,7 +7,7 @@ HTL-Diplomarbeit im Dreierteam: Indoor-Positionierung mit UWB, Trilateration, Na
 
 ## Ziele
 - **DIC-Projekt (bis ca. Februar/März):** Erstes Ranging mit dem ESP32 als Tag (DWM3000EVB), Position wird an den PC weitergegeben. Proprietär, ohne Handy-App, ohne Extras.
-- **Diplomarbeit:** Ranging von iPhone und Android als Tags, ESP32 als Ersatztag mit eigener Firmware, Navigationssystem als App für jedes OS.
+- **Diplomarbeit:** Ranging mit Android als Tag (iPhone optional), ESP32 als Ersatztag mit eigener Firmware, Navigationssystem als Android-App (iOS optional).
 - Das Dic Projekt hat oberste Priorität gegenüber der Diplomarbeit, da es ja aufeinander aufbaut 
 
 ## Begriffe
@@ -32,6 +32,7 @@ HTL-Diplomarbeit im Dreierteam: Indoor-Positionierung mit UWB, Trilateration, Na
 
 ## Entscheidungen
 (Datum, Entscheidung, Grund)
+- 18.12.2026: iPhone/iOS ist optional, Android hat Vorrang. Grund: begrenzte Zeit, Widerspruch zwischen Zielen und Plan A aufgelöst.
 
 ## Fehler, die wir nicht wiederholen
 (Problem, Ursache, Lösung)

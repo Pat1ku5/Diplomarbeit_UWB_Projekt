@@ -46,8 +46,14 @@ meist ein einfaches eigenes TWR. Die Anker brauchen dafür voraussichtlich versc
 - [ ] Stichtag und Kriterium festlegen, ab wann von Plan A (Handy) auf Plan B (ESP32) gewechselt wird
 
 ### 5. Widerspruch iPhone
-In KNOWLEDGE.md ist iPhone-Ranging unter "Ziele" ein Ziel, in Plan A ist iOS optional.
-- [ ] Entscheiden und KNOWLEDGE.md anpassen
+In KNOWLEDGE.md war iPhone-Ranging unter "Ziele" ein Ziel, in Plan A war iOS optional.
+- [x] Entscheiden und KNOWLEDGE.md anpassen (18.12.2026: iPhone ist optional)
+
+## Organisation und Repo
+- [ ] Daniel und Andres ins GitHub-Repo einladen (GitHub-Namen nötig)
+- [ ] Vorschlag aus AUFGABEN_claude.md im Team besprechen, in AUFGABEN.md übernehmen, danach AUFGABEN_claude.md löschen
+- [ ] Commit-Regel in CLAUDE.md erweitern: ToDo.md, README.md, .gitignore und .claude/ fehlen in der Liste der erlaubten Dateien
+- [ ] Typ des ESP32-Boards feststellen und in KNOWLEDGE.md unter Hardware eintragen
 
 ## Termine und schriftliche Arbeit
 - [ ] Genaue Abgabetermine für DIC-Projekt und Diplomarbeit eintragen

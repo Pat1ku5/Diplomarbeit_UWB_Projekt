@@ -1,6 +1,6 @@
 # Diplomarbeit: Indoor-Positionierung mit UWB
 
-Regeln für Claude. Kurz halten. Wissen steht in KNOWLEDGE.md, Aufgaben in AUFGABEN.md.
+Regeln für Claude. Kurz halten. Wissen steht in KNOWLEDGE.md, Aufgaben in AUFGABEN.md, offene Projektfragen in ToDo.md.
 
 @KNOWLEDGE.md
 @AUFGABEN.md
@@ -17,9 +17,9 @@ Fehlt die Datei, frag nach, wer die Person ist, und lege sie an.
 Jeder Ordner hat eine eigene KNOWLEDGE.md für Teilbereichswissen.
 
 ## Beginn jeder Session
-1. Lies KNOWLEDGE.md und AUFGABEN.md neu (der Pull kann nach dem ersten Laden passiert sein).
+1. Lies KNOWLEDGE.md, AUFGABEN.md und ToDo.md neu (der Pull kann nach dem ersten Laden passiert sein).
 2. Lies die 3 neuesten Dateien in log/ und die KNOWLEDGE.md im Ordner der Person.
-3. Nenne die offenen Aufgaben der Person und frag, womit wir anfangen.
+3. Nenne die offenen Aufgaben der Person und dazu passende Punkte aus ToDo.md und frag, womit wir anfangen.
 
 ## Während der Arbeit
 - Nach jedem fertigen Schritt: committen, git pull --rebase, pushen.

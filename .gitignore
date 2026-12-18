@@ -1,1 +1,14 @@
 CLAUDE.local.md
+
+# PlatformIO / ESP-IDF
+.pio/
+build/
+
+# Android
+.gradle/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
