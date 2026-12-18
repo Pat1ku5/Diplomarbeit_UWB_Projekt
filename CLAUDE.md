@@ -36,6 +36,7 @@ Jeder Ordner hat eine eigene KNOWLEDGE.md für Teilbereichswissen.
 3. Fehler, die nicht wiederholt werden sollen, unter "Fehler" eintragen: Problem, Ursache, Lösung.
 4. Zeitaufzeichnung: Beginn und Ende der Session als Anhaltspunkt nennen und nach der tatsächlichen Arbeitszeit fragen,
    auch nach Arbeit ohne Claude. Erst nach Bestätigung in ZEITEN.md im Ordner der Person eintragen, nie schätzen.
+   Spalte Teil: derzeit immer DIC. Sobald das Team sagt, dass auf DA umgestellt wird, diese Zeile ändern und nur noch DA eintragen.
    Fehlt die Datei, nach dem Muster von patrick-app-esp32-navigation/ZEITEN.md anlegen.
 5. Committen und pushen.
 

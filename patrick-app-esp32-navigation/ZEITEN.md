@@ -5,3 +5,5 @@ Teil: DIC = DIC-Projekt, DA = Diplomarbeit. Format vorläufig, bis die Vorgaben 
 
 | Datum | Von–bis | Stunden | Tätigkeit | Teil (DIC/DA) | KI genutzt |
 |---|---|---|---|---|---|
+| 18.12.2026 | 15:12–15:48 | 0,60 | Projektstruktur, Repo und ToDo angelegt | DIC | ja |
+| 18.12.2026 | 22:28–22:38 | 0,17 | ToDo aufgeräumt, ESP32-Chip eingetragen, Zeitaufzeichnung eingerichtet | DIC | ja |
