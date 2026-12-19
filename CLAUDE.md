@@ -23,6 +23,7 @@ Jeder Ordner hat eine eigene KNOWLEDGE.md für Teilbereichswissen.
 
 ## Während der Arbeit
 - Nach jedem fertigen Schritt: committen, git pull --rebase, pushen.
+  Code nur pushen, wenn er kompiliert.
 - Committe nur: den Ordner der Person (laut CLAUDE.local.md), CLAUDE.md, KNOWLEDGE.md, AUFGABEN.md, ToDo.md, README.md, .gitignore, .claude/, log/.
   Niemals git add . oder git add -A. Vor dem Commit git status prüfen.
 - Dateien in den Ordnern der anderen Personen nur lesen. Änderungen dort nur nach Rückfrage.
