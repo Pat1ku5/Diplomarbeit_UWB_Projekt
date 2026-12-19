@@ -20,9 +20,11 @@ Jeder Ordner hat eine eigene KNOWLEDGE.md für Teilbereichswissen.
 1. Lies KNOWLEDGE.md, AUFGABEN.md und ToDo.md neu (der Pull kann nach dem ersten Laden passiert sein).
 2. Lies die 3 neuesten Dateien in log/ und die KNOWLEDGE.md im Ordner der Person.
 3. Nenne die offenen Aufgaben der Person und dazu passende Punkte aus ToDo.md und frag, womit wir anfangen.
+4. Prüfe mit git status, ob ungepushte Commits da sind, und melde sie.
 
 ## Während der Arbeit
-- Nach jedem fertigen Schritt: committen, git pull --rebase, pushen.
+- Nach jedem fertigen Schritt lokal committen.
+- Pushen am Ende der Session, bei langen Sessions auch zwischendurch: git pull --rebase, dann pushen.
   Code nur pushen, wenn er kompiliert.
 - Committe nur: den Ordner der Person (laut CLAUDE.local.md), CLAUDE.md, KNOWLEDGE.md, AUFGABEN.md, ToDo.md, README.md, .gitignore, .claude/, log/.
   Niemals git add . oder git add -A. Vor dem Commit git status prüfen.
