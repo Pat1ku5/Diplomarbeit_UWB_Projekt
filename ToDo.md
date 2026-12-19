@@ -56,6 +56,7 @@ Einschätzung anhand der Aufgabenlisten, nicht gemessen: Patrick hat in der Dipl
   Grund: Das Repo ist öffentlich, Qorvo-Unterlagen dürfen nicht ohne Zustimmung weitergegeben werden.
 
 ## Organisation und Repo
+- [ ] GitHub-Repo auf privat stellen (Settings, General, Danger Zone, Change visibility). Daniel und Andres brauchen danach die Einladung auch zum Klonen.
 - [ ] Daniel und Andres als Collaborators einladen (GitHub: Settings, Collaborators, Add people). Klonen geht ohne Einladung, Pushen nicht.
 - [ ] Vorschlag aus AUFGABEN_claude.md im Team besprechen, in AUFGABEN.md übernehmen, danach AUFGABEN_claude.md löschen
 - [ ] Genaue Boardbezeichnung des ESP32 (Aufdruck auf Modul und Platine) in KNOWLEDGE.md unter Hardware ergänzen. Der Chip ist schon eingetragen.
